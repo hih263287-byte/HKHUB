@@ -1,6 +1,6 @@
 
 --================================================
--- NPHKHUB MOBILE | DARK EDITION
+-- -- HK HUB MOBILE | DARK EDITION | DARK EDITION
 -- Version: 1.0
 --================================================
 
@@ -23,7 +23,7 @@ local GRAY = Color3.fromRGB(160,160,165)
 
 -- Screen GUI
 local GUI = Instance.new("ScreenGui")
-GUI.Name = "NPHKHUB"
+GUI.Name = "GUI.Name = "HK HUB""
 GUI.ResetOnSpawn = false
 GUI.DisplayOrder = 999
 GUI.Parent = PlayerGui
@@ -70,7 +70,7 @@ local Title = Instance.new("TextLabel")
 Title.Size = UDim2.new(1,-100,1,0)
 Title.Position = UDim2.fromOffset(15,0)
 Title.BackgroundTransparency = 1
-Title.Text = "NPHKHUB"
+Title.Text = "HK HUB""
 Title.TextColor3 = RED
 Title.TextSize = 23
 Title.Font = Enum.Font.GothamBold
